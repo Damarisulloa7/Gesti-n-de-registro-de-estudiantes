@@ -1,0 +1,14 @@
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\bin\Debug\net10.0\MiProyectoEstudiantes.exe
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\bin\Debug\net10.0\MiProyectoEstudiantes.deps.json
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\bin\Debug\net10.0\MiProyectoEstudiantes.runtimeconfig.json
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\bin\Debug\net10.0\MiProyectoEstudiantes.dll
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\bin\Debug\net10.0\MiProyectoEstudiantes.pdb
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\MiProyectoEstudiantes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\MiProyectoEstudiantes.AssemblyInfoInputs.cache
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\MiProyectoEstudiantes.AssemblyInfo.cs
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\MiProyectoEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\MiProyectoEstudiantes.dll
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\refint\MiProyectoEstudiantes.dll
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\MiProyectoEstudiantes.pdb
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\MiProyectoEstudiantes.genruntimeconfig.cache
+C:\Users\USUARIO\MiProyectoCSharp\MiProyectoEstudiantes\obj\Debug\net10.0\ref\MiProyectoEstudiantes.dll
